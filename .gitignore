@@ -1,0 +1,11 @@
+# Java compiler output
+*.class
+
+# IntelliJ IDEA and build output
+.idea/
+out/
+*.iml
+
+# Local compile/check directories
+**/compile-check/
+**/_check/
